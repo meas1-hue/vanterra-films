@@ -13,13 +13,13 @@ if (heroReel && !motionPreference.matches) heroReel.play().catch(() => {});
 
 const films = isSpanish ? {
   client: { title: 'Reel de barbería: Estilo Propio', description: 'Un reel vertical de 25 segundos para una barbería de Cape Coral: historia, ritmo, títulos animados y música armados con cortes reales. Compartido con permiso.', vertical: true },
-  reel: { title: 'Video de muestra de Vanterra Films', description: 'Una muestra breve de grabación aérea, edición y animación 3D. Las tomas aéreas son de Galveston, Texas, y Addison, Vermont.', captions: '/vanterra-films/assets/reel-es.vtt' },
+  reel: { title: 'Demo de Vanterra Films', description: 'Grabación propia, filmada y editada por Vanterra Films: un recorrido por la casa, el exterior al anochecer y un detalle navideño, montado con música y títulos por capítulo. Los títulos en pantalla están en inglés.' },
   property: { title: 'Una propiedad de Vermont desde el aire', description: 'Mira la casa y el terreno en una misma toma. Elige el video vertical para ver cómo se ve la misma propiedad en un celular.' },
   coast: { title: 'Un recorrido por la costa de Galveston', description: 'Mira cómo una toma aérea puede presentar un destino y mostrar qué hay alrededor.' },
   motion: { title: 'Ruta de vuelo', description: 'Una animación 3D original de una costa ficticia. Podemos añadir gráficos para mostrar una ruta o ubicar puntos importantes en una propiedad.', captions: '/vanterra-films/assets/flight-path-es.vtt' },
 } : {
   client: { title: 'Barbershop reel: Estilo Propio', description: 'A 25-second vertical reel for a Cape Coral barbershop: story, pacing, motion titles and music built around real cuts from the shop. Shared with permission.', vertical: true },
-  reel: { title: 'Vanterra Films sample reel', description: 'A short sample of aerial filming, editing, and 3D animation. The aerial clips show Galveston, Texas, and Addison, Vermont.' },
+  reel: { title: 'Vanterra Films Demo', description: 'Our own footage, filmed and edited by Vanterra Films: a walk through the home, the outside at nightfall and a holiday detail, cut to music with chapter titles.' },
   property: { title: 'A closer look at a Vermont property', description: 'See how wide aerial views show the home and land together. Choose the vertical cut to see how the same property looks on a phone.' },
   coast: { title: 'A look along the Galveston coast', description: 'See how an aerial pass can introduce a destination and show what’s nearby.' },
   motion: { title: 'Flight Path', description: 'An original 3D animation of a fictional coast. A custom overlay can help show a route or explain how a site is laid out.' },
