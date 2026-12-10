@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+ <url>
+  <loc>https://meas1-hue.github.io/vanterra-films/</loc>
+  <lastmod>2026-12-10</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://meas1-hue.github.io/vanterra-films/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://meas1-hue.github.io/vanterra-films/es/"/>
+ </url>
+ <url>
+  <loc>https://meas1-hue.github.io/vanterra-films/drone-professional-video/</loc>
+  <lastmod>2026-12-10</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://meas1-hue.github.io/vanterra-films/drone-professional-video/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://meas1-hue.github.io/vanterra-films/es/drone-professional-video/"/>
+ </url>
+ <url>
+  <loc>https://meas1-hue.github.io/vanterra-films/es/</loc>
+  <lastmod>2026-12-10</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://meas1-hue.github.io/vanterra-films/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://meas1-hue.github.io/vanterra-films/es/"/>
+ </url>
+ <url>
+  <loc>https://meas1-hue.github.io/vanterra-films/es/drone-professional-video/</loc>
+  <lastmod>2026-12-10</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://meas1-hue.github.io/vanterra-films/drone-professional-video/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://meas1-hue.github.io/vanterra-films/es/drone-professional-video/"/>
+ </url>
+ <url>
+  <loc>https://meas1-hue.github.io/vanterra-films/es/video-services/</loc>
+  <lastmod>2026-12-10</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://meas1-hue.github.io/vanterra-films/video-services/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://meas1-hue.github.io/vanterra-films/es/video-services/"/>
+ </url>
+ <url>
+  <loc>https://meas1-hue.github.io/vanterra-films/video-services/</loc>
+  <lastmod>2026-12-10</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://meas1-hue.github.io/vanterra-films/video-services/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://meas1-hue.github.io/vanterra-films/es/video-services/"/>
+ </url>
+</urlset>
