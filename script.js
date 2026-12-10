@@ -205,6 +205,18 @@ function downloadRequest(values) {
   setTimeout(() => URL.revokeObjectURL(url), 10000);
 }
 
+// Visit attribution the visitor's URL already carries (row 4).
+function attribution() {
+  const params = new URLSearchParams(location.search);
+  const pick = key => params.get(key) || '';
+  return {
+    utm_source: pick('utm_source'), utm_medium: pick('utm_medium'),
+    utm_campaign: pick('utm_campaign'), utm_content: pick('utm_content'),
+    utm_term: pick('utm_term'), referrer: document.referrer || '',
+    landing_page: location.pathname,
+  };
+}
+
 let priorPayload;
 let inquiryId;
 form.addEventListener('submit', async event => {
@@ -227,7 +239,7 @@ form.addEventListener('submit', async event => {
     const response = await fetch(form.action, {
       method: 'POST',
       headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-      body: JSON.stringify({ ...values, id: inquiryId }),
+      body: JSON.stringify({ ...values, ...attribution(), id: inquiryId }),
       signal: AbortSignal.timeout(12000),
     });
     const result = await response.json();
